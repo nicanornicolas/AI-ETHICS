@@ -1,0 +1,15 @@
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environments
+env/
+venv/
+.env
+
+# Mac system files
+.DS_Store
